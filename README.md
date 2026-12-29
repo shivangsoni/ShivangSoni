@@ -33,16 +33,6 @@ Production systems supporting large-scale legal hold management at Microsoft.
 
 **Focus:** .NET · React · TypeScript · Azure · Microservices · SQL · Cloud Infrastructure
 
-## ✍️ Writing & Research
-
-I write about practical challenges in building and deploying reliable AI agents, including:
-
-* Responsible AI for enterprise AI agents
-* Agent evaluation and reliability
-* MCP and enterprise agent infrastructure
-* AI safety in production
-* Building trustworthy AI systems
-
 ## 🛠️ Technologies
 
 **AI:** LLMs · AI Agents · MCP · RAG · Azure OpenAI · AI Evaluation
